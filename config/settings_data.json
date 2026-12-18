@@ -51,6 +51,7 @@
     "pluginseo_metaDescription404Template": "The page you requested can't be found, please visit %% shop.domain %% instead",
     "pluginseo_structuredDataDisplayLogo": false,
     "pluginseo_structuredDataReviewApp": "autodetect",
+    "pluginseo_structuredDataMpnSource": "shopify_id",
     "content_for_index": []
   }
 }
